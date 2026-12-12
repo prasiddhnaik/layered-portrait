@@ -3,7 +3,7 @@
 A Codex skill for drawing cel-shaded portraits in 13 editable layers. It includes a blank TypeScript canvas project.
 
 <p align="center">
-  <a href="examples/salute.png"><img src="examples/salute.png" height="480" alt="A brown-haired, red-eyed character with a neutral expression salutes in a dark flight jacket, carrying a peaked cap in his other hand"></a>
+  <a href="examples/salute.png"><img src="examples/salute.png" height="480" alt="A red-eyed character salutes with a slight smile. The white bird and globe on his blue shoulder patch also appear in silver on the cap he carries."></a>
 </p>
 
 **Salute** shows how the 13 layers work for a full-body pose. Select the image to see it at full resolution.
