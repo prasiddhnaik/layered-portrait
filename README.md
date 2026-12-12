@@ -2,6 +2,12 @@
 
 A Codex skill for drawing cel-shaded portraits in 13 editable layers. It includes a blank TypeScript canvas project.
 
+<p align="center">
+  <a href="examples/salute.png"><img src="examples/salute.png" height="480" alt="A brown-haired, red-eyed character with a neutral expression salutes in a dark flight jacket, carrying a peaked cap in his other hand"></a>
+</p>
+
+**Salute** shows how the 13 layers work for a full-body pose. Select the image to see it at full resolution.
+
 The artist or agent draws the contours, colors and shadows in `art.ts`. The Bun scripts create previews, export a layered Photoshop file and verify that its visible layers reproduce the PNG. The workflow runs locally without an image generation API key.
 
 ## Install the skill
