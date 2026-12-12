@@ -1,0 +1,4 @@
+interface:
+  display_name: "Layered Portrait"
+  short_description: "Build a cel-shaded portrait in 13 editable layers"
+  default_prompt: "Use $layered-portrait to draw my character from the pose and outfit references, then export the layered PSD, PNG and stage viewer."

@@ -1,0 +1,14 @@
+{
+  "name": "layered-portrait",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "grid": "bun run grid.ts",
+    "preview": "bun run render.ts preview",
+    "build": "bun run render.ts build"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "ag-psd": "34.2.6"
+  }
+}
